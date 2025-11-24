@@ -1,0 +1,919 @@
+2025-11-17 16:00:14,706 - INFO - Fetching sitemap: https://www.dailydoseofds.com/sitemap-posts.xml
+2025-11-17 16:00:15,081 - INFO - Found 211 URLs in sitemap
+2025-11-17 16:00:15,083 - INFO - 
+[1/211] Processing URL...
+2025-11-17 16:00:17,398 - INFO - 
+[2/211] Processing URL...
+2025-11-17 16:00:19,845 - INFO - 
+[3/211] Processing URL...
+2025-11-17 16:00:22,150 - INFO - 
+[4/211] Processing URL...
+2025-11-17 16:00:24,457 - INFO - 
+[5/211] Processing URL...
+2025-11-17 16:00:26,890 - INFO - 
+[6/211] Processing URL...
+2025-11-17 16:00:29,347 - INFO - 
+[7/211] Processing URL...
+2025-11-17 16:00:31,807 - INFO - 
+[8/211] Processing URL...
+2025-11-17 16:00:34,319 - INFO - 
+[9/211] Processing URL...
+2025-11-17 16:00:36,802 - INFO - 
+[10/211] Processing URL...
+2025-11-17 16:00:39,495 - INFO - 
+[11/211] Processing URL...
+2025-11-17 16:00:41,954 - INFO - 
+[12/211] Processing URL...
+2025-11-17 16:00:44,568 - INFO - 
+[13/211] Processing URL...
+2025-11-17 16:00:47,175 - INFO - 
+[14/211] Processing URL...
+2025-11-17 16:00:49,894 - INFO - 
+[15/211] Processing URL...
+2025-11-17 16:00:52,337 - INFO - 
+[16/211] Processing URL...
+2025-11-17 16:00:55,024 - INFO - 
+[17/211] Processing URL...
+2025-11-17 16:00:57,537 - INFO - 
+[18/211] Processing URL...
+2025-11-17 16:00:59,998 - INFO - 
+[19/211] Processing URL...
+2025-11-17 16:01:02,574 - INFO - 
+[20/211] Processing URL...
+2025-11-17 16:01:04,945 - INFO - 
+[21/211] Processing URL...
+2025-11-17 16:01:07,675 - INFO - 
+[22/211] Processing URL...
+2025-11-17 16:01:10,184 - INFO - 
+[23/211] Processing URL...
+2025-11-17 16:01:12,637 - INFO - 
+[24/211] Processing URL...
+2025-11-17 16:01:15,139 - INFO - 
+[25/211] Processing URL...
+2025-11-17 16:01:17,671 - INFO - 
+[26/211] Processing URL...
+2025-11-17 16:01:20,157 - INFO - 
+[27/211] Processing URL...
+2025-11-17 16:01:22,690 - INFO - 
+[28/211] Processing URL...
+2025-11-17 16:01:25,188 - INFO - 
+[29/211] Processing URL...
+2025-11-17 16:01:27,825 - INFO - 
+[30/211] Processing URL...
+2025-11-17 16:01:30,348 - INFO - 
+[31/211] Processing URL...
+2025-11-17 16:01:32,897 - INFO - 
+[32/211] Processing URL...
+2025-11-17 16:01:35,821 - INFO - 
+[33/211] Processing URL...
+2025-11-17 16:04:47,786 - INFO - Starting sitemap crawl from: https://www.dailydoseofds.com/sitemap-posts.xml
+2025-11-17 16:04:47,786 - INFO - Output folder: dailydoseofds_articles
+2025-11-17 16:04:47,787 - INFO - Fetching sitemap: https://www.dailydoseofds.com/sitemap-posts.xml
+2025-11-17 16:04:48,083 - INFO - Found 211 URLs in sitemap
+2025-11-17 16:04:48,084 - INFO - 
+[1/211] Processing URL...
+2025-11-17 16:04:48,085 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-15-with-implementation/
+2025-11-17 16:04:48,734 - INFO - Saved: ai-agents-crash-course-part-15-with-implementation.html
+2025-11-17 16:04:50,736 - INFO - 
+[2/211] Processing URL...
+2025-11-17 16:04:50,738 - INFO - Downloading: https://www.dailydoseofds.com/p/arq-a-new-structured-reasoning-approach-for-llms/
+2025-11-17 16:04:51,466 - INFO - Saved: p_arq-a-new-structured-reasoning-approach-for-llms.html
+2025-11-17 16:04:53,468 - INFO - 
+[3/211] Processing URL...
+2025-11-17 16:04:53,469 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-16/
+2025-11-17 16:04:54,145 - INFO - Saved: mlops-crash-course-part-16.html
+2025-11-17 16:04:56,147 - INFO - 
+[4/211] Processing URL...
+2025-11-17 16:04:56,148 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-15/
+2025-11-17 16:04:56,787 - INFO - Saved: mlops-crash-course-part-15.html
+2025-11-17 16:04:58,789 - INFO - 
+[5/211] Processing URL...
+2025-11-17 16:04:58,790 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-14/
+2025-11-17 16:04:59,433 - INFO - Saved: mlops-crash-course-part-14.html
+2025-11-17 16:05:01,436 - INFO - 
+[6/211] Processing URL...
+2025-11-17 16:05:01,437 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-13/
+2025-11-17 16:05:02,114 - INFO - Saved: mlops-crash-course-part-13.html
+2025-11-17 16:05:04,116 - INFO - 
+[7/211] Processing URL...
+2025-11-17 16:05:04,117 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-12/
+2025-11-17 16:05:04,753 - INFO - Saved: mlops-crash-course-part-12.html
+2025-11-17 16:05:06,756 - INFO - 
+[8/211] Processing URL...
+2025-11-17 16:05:06,756 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-11/
+2025-11-17 16:05:07,395 - INFO - Saved: mlops-crash-course-part-11.html
+2025-11-17 16:05:09,397 - INFO - 
+[9/211] Processing URL...
+2025-11-17 16:05:09,398 - INFO - Downloading: https://www.dailydoseofds.com/p/building-trustworthy-agentic-rag-workflows/
+2025-11-17 16:05:10,081 - INFO - Saved: p_building-trustworthy-agentic-rag-workflows.html
+2025-11-17 16:05:12,084 - INFO - 
+[10/211] Processing URL...
+2025-11-17 16:05:12,085 - INFO - Downloading: https://www.dailydoseofds.com/p/build-and-deploy-agents-to-production/
+2025-11-17 16:05:12,729 - INFO - Saved: p_build-and-deploy-agents-to-production.html
+2025-11-17 16:05:14,732 - INFO - 
+[11/211] Processing URL...
+2025-11-17 16:05:14,733 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-context-engineering-workflow/
+2025-11-17 16:05:15,375 - INFO - Saved: p_building-a-context-engineering-workflow.html
+2025-11-17 16:05:17,377 - INFO - 
+[12/211] Processing URL...
+2025-11-17 16:05:17,378 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-browser-automation-agent/
+2025-11-17 16:05:17,993 - INFO - Saved: p_building-a-browser-automation-agent.html
+2025-11-17 16:05:19,996 - INFO - 
+[13/211] Processing URL...
+2025-11-17 16:05:19,997 - INFO - Downloading: https://www.dailydoseofds.com/p/build-a-reasoning-llm-using-grpo/
+2025-11-17 16:05:20,596 - INFO - Saved: p_build-a-reasoning-llm-using-grpo.html
+2025-11-17 16:05:22,599 - INFO - 
+[14/211] Processing URL...
+2025-11-17 16:05:22,600 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-make-rag-systems-32x-memory-efficient/
+2025-11-17 16:05:23,219 - INFO - Saved: p_hands-on-make-rag-systems-32x-memory-efficient.html
+2025-11-17 16:05:25,222 - INFO - 
+[15/211] Processing URL...
+2025-11-17 16:05:25,223 - INFO - Downloading: https://www.dailydoseofds.com/p/build-a-multi-agent-content-creation-system/
+2025-11-17 16:05:25,848 - INFO - Saved: p_build-a-multi-agent-content-creation-system.html
+2025-11-17 16:05:27,851 - INFO - 
+[16/211] Processing URL...
+2025-11-17 16:05:27,852 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-10/
+2025-11-17 16:05:28,484 - INFO - Saved: mlops-crash-course-part-10.html
+2025-11-17 16:05:30,486 - INFO - 
+[17/211] Processing URL...
+2025-11-17 16:05:30,487 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-9/
+2025-11-17 16:05:31,122 - INFO - Saved: mlops-crash-course-part-9.html
+2025-11-17 16:05:33,124 - INFO - 
+[18/211] Processing URL...
+2025-11-17 16:05:33,125 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-8/
+2025-11-17 16:05:33,818 - INFO - Saved: mlops-crash-course-part-8.html
+2025-11-17 16:05:35,821 - INFO - 
+[19/211] Processing URL...
+2025-11-17 16:05:35,823 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-7/
+2025-11-17 16:05:36,545 - INFO - Saved: mlops-crash-course-part-7.html
+2025-11-17 16:05:38,548 - INFO - 
+[20/211] Processing URL...
+2025-11-17 16:05:38,549 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-1-with-implementations/
+2025-11-17 16:05:39,310 - INFO - Saved: a-crash-course-on-building-rag-systems-part-1-with-implementations.html
+2025-11-17 16:05:41,314 - INFO - 
+[21/211] Processing URL...
+2025-11-17 16:05:41,316 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-6/
+2025-11-17 16:05:42,017 - INFO - Saved: mlops-crash-course-part-6.html
+2025-11-17 16:05:44,021 - INFO - 
+[22/211] Processing URL...
+2025-11-17 16:05:44,022 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-5/
+2025-11-17 16:05:44,936 - INFO - Saved: mlops-crash-course-part-5.html
+2025-11-17 16:05:46,940 - INFO - 
+[23/211] Processing URL...
+2025-11-17 16:05:46,942 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-4/
+2025-11-17 16:05:47,824 - INFO - Saved: mlops-crash-course-part-4.html
+2025-11-17 16:05:49,828 - INFO - 
+[24/211] Processing URL...
+2025-11-17 16:05:49,830 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-3/
+2025-11-17 16:05:50,791 - INFO - Saved: mlops-crash-course-part-3.html
+2025-11-17 16:05:52,793 - INFO - 
+[25/211] Processing URL...
+2025-11-17 16:05:52,794 - INFO - Downloading: https://www.dailydoseofds.com/p/supervised-reinforcement-fine-tuning-in-llms/
+2025-11-17 16:05:53,516 - INFO - Saved: p_supervised-reinforcement-fine-tuning-in-llms.html
+2025-11-17 16:05:55,519 - INFO - 
+[26/211] Processing URL...
+2025-11-17 16:05:55,520 - INFO - Downloading: https://www.dailydoseofds.com/p/3-prompting-techniques-for-reasoning-in-llms/
+2025-11-17 16:05:56,289 - INFO - Saved: p_3-prompting-techniques-for-reasoning-in-llms.html
+2025-11-17 16:05:58,291 - INFO - 
+[27/211] Processing URL...
+2025-11-17 16:05:58,292 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-1/
+2025-11-17 16:05:59,019 - INFO - Saved: mlops-crash-course-part-1.html
+2025-11-17 16:06:01,021 - INFO - 
+[28/211] Processing URL...
+2025-11-17 16:06:01,022 - INFO - Downloading: https://www.dailydoseofds.com/mlops-crash-course-part-2/
+2025-11-17 16:06:01,739 - INFO - Saved: mlops-crash-course-part-2.html
+2025-11-17 16:06:03,742 - INFO - 
+[29/211] Processing URL...
+2025-11-17 16:06:03,744 - INFO - Downloading: https://www.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch/
+2025-11-17 16:06:04,518 - INFO - Saved: p_4-stages-of-training-llms-from-scratch.html
+2025-11-17 16:06:06,520 - INFO - 
+[30/211] Processing URL...
+2025-11-17 16:06:06,522 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-9/
+2025-11-17 16:06:07,409 - INFO - Saved: model-context-protocol-crash-course-part-9.html
+2025-11-17 16:06:09,413 - INFO - 
+[31/211] Processing URL...
+2025-11-17 16:06:09,414 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-8/
+2025-11-17 16:06:10,195 - INFO - Saved: model-context-protocol-crash-course-part-8.html
+2025-11-17 16:06:12,198 - INFO - 
+[32/211] Processing URL...
+2025-11-17 16:06:12,200 - INFO - Downloading: https://www.dailydoseofds.com/p/a-free-mini-crash-course-on-ai-agents/
+2025-11-17 16:06:12,879 - INFO - Saved: p_a-free-mini-crash-course-on-ai-agents.html
+2025-11-17 16:06:14,883 - INFO - 
+[33/211] Processing URL...
+2025-11-17 16:06:14,885 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-real-time-voice-rag-agent/
+2025-11-17 16:06:15,636 - INFO - Saved: p_building-a-real-time-voice-rag-agent.html
+2025-11-17 16:06:17,639 - INFO - 
+[34/211] Processing URL...
+2025-11-17 16:06:17,640 - INFO - Downloading: https://www.dailydoseofds.com/p/step-by-step-guide-to-fine-tune-qwen3/
+2025-11-17 16:06:18,429 - INFO - Saved: p_step-by-step-guide-to-fine-tune-qwen3.html
+2025-11-17 16:06:20,432 - INFO - 
+[35/211] Processing URL...
+2025-11-17 16:06:20,434 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-mcp-powered-deep-researcher/
+2025-11-17 16:06:21,359 - INFO - Saved: p_hands-on-mcp-powered-deep-researcher.html
+2025-11-17 16:06:23,362 - INFO - 
+[36/211] Processing URL...
+2025-11-17 16:06:23,363 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-7/
+2025-11-17 16:06:24,118 - INFO - Saved: model-context-protocol-crash-course-part-7.html
+2025-11-17 16:06:26,121 - INFO - 
+[37/211] Processing URL...
+2025-11-17 16:06:26,122 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-6/
+2025-11-17 16:06:26,933 - INFO - Saved: model-context-protocol-crash-course-part-6.html
+2025-11-17 16:06:28,937 - INFO - 
+[38/211] Processing URL...
+2025-11-17 16:06:28,938 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-4/
+2025-11-17 16:06:29,820 - INFO - Saved: model-context-protocol-crash-course-part-4.html
+2025-11-17 16:06:31,823 - INFO - 
+[39/211] Processing URL...
+2025-11-17 16:06:31,824 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-2/
+2025-11-17 16:06:32,617 - INFO - Saved: model-context-protocol-crash-course-part-2.html
+2025-11-17 16:06:34,620 - INFO - 
+[40/211] Processing URL...
+2025-11-17 16:06:34,621 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-3/
+2025-11-17 16:06:35,245 - INFO - Saved: model-context-protocol-crash-course-part-3.html
+2025-11-17 16:06:37,250 - INFO - 
+[41/211] Processing URL...
+2025-11-17 16:06:37,251 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-5/
+2025-11-17 16:06:38,007 - INFO - Saved: model-context-protocol-crash-course-part-5.html
+2025-11-17 16:06:40,011 - INFO - 
+[42/211] Processing URL...
+2025-11-17 16:06:40,013 - INFO - Downloading: https://www.dailydoseofds.com/p/build-an-mcp-powered-rag-over-videos/
+2025-11-17 16:06:40,814 - INFO - Saved: p_build-an-mcp-powered-rag-over-videos.html
+2025-11-17 16:06:42,816 - INFO - 
+[43/211] Processing URL...
+2025-11-17 16:06:42,818 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-build-an-mcp-powered-audio-analysis-toolkit/
+2025-11-17 16:06:43,592 - INFO - Saved: p_hands-on-build-an-mcp-powered-audio-analysis-toolkit.html
+2025-11-17 16:06:45,594 - INFO - 
+[44/211] Processing URL...
+2025-11-17 16:06:45,595 - INFO - Downloading: https://www.dailydoseofds.com/p/build-a-multi-agent-network-with-agent2agent-protocol/
+2025-11-17 16:06:46,221 - INFO - Saved: p_build-a-multi-agent-network-with-agent2agent-protocol.html
+2025-11-17 16:06:48,223 - INFO - 
+[45/211] Processing URL...
+2025-11-17 16:06:48,223 - INFO - Downloading: https://www.dailydoseofds.com/p/discriminative-vs-generative-models/
+2025-11-17 16:06:48,935 - INFO - Saved: p_discriminative-vs-generative-models.html
+2025-11-17 16:06:50,937 - INFO - 
+[46/211] Processing URL...
+2025-11-17 16:06:50,938 - INFO - Downloading: https://www.dailydoseofds.com/p/the-mathematics-behind-rbf-kernel/
+2025-11-17 16:06:51,681 - INFO - Saved: p_the-mathematics-behind-rbf-kernel.html
+2025-11-17 16:06:53,682 - INFO - 
+[47/211] Processing URL...
+2025-11-17 16:06:53,684 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-build-your-reasoning-llm/
+2025-11-17 16:06:54,294 - INFO - Saved: p_hands-on-build-your-reasoning-llm.html
+2025-11-17 16:06:56,296 - INFO - 
+[48/211] Processing URL...
+2025-11-17 16:06:56,296 - INFO - Downloading: https://www.dailydoseofds.com/p/mcp-powered-rag-over-complex-docs/
+2025-11-17 16:06:56,949 - INFO - Saved: p_mcp-powered-rag-over-complex-docs.html
+2025-11-17 16:06:58,951 - INFO - 
+[49/211] Processing URL...
+2025-11-17 16:06:58,952 - INFO - Downloading: https://www.dailydoseofds.com/p/build-a-shared-memory-for-claude-desktop-and-cursor/
+2025-11-17 16:06:59,559 - INFO - Saved: p_build-a-shared-memory-for-claude-desktop-and-cursor.html
+2025-11-17 16:07:01,561 - INFO - 
+[50/211] Processing URL...
+2025-11-17 16:07:01,562 - INFO - Downloading: https://www.dailydoseofds.com/p/build-an-mcp-server-to-connect-to-200-data-sources/
+2025-11-17 16:07:02,401 - INFO - Saved: p_build-an-mcp-server-to-connect-to-200-data-sources.html
+2025-11-17 16:07:04,405 - INFO - 
+[51/211] Processing URL...
+2025-11-17 16:07:04,405 - INFO - Downloading: https://www.dailydoseofds.com/p/an-mcp-powered-voice-agent/
+2025-11-17 16:07:05,067 - INFO - Saved: p_an-mcp-powered-voice-agent.html
+2025-11-17 16:07:07,070 - INFO - 
+[52/211] Processing URL...
+2025-11-17 16:07:07,071 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-building-an-mcp-powered-financial-analyst/
+2025-11-17 16:07:07,622 - INFO - Saved: p_hands-on-building-an-mcp-powered-financial-analyst.html
+2025-11-17 16:07:09,624 - INFO - 
+[53/211] Processing URL...
+2025-11-17 16:07:09,625 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-100-local-mcp-client/
+2025-11-17 16:07:10,206 - INFO - Saved: p_building-a-100-local-mcp-client.html
+2025-11-17 16:07:12,208 - INFO - 
+[54/211] Processing URL...
+2025-11-17 16:07:12,208 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-mcp-powered-synthetic-data-generator/
+2025-11-17 16:07:12,836 - INFO - Saved: p_hands-on-mcp-powered-synthetic-data-generator.html
+2025-11-17 16:07:14,838 - INFO - 
+[55/211] Processing URL...
+2025-11-17 16:07:14,838 - INFO - Downloading: https://www.dailydoseofds.com/p/3-techniques-to-train-an-llm-using-another-llm/
+2025-11-17 16:07:15,431 - INFO - Saved: p_3-techniques-to-train-an-llm-using-another-llm.html
+2025-11-17 16:07:17,435 - INFO - 
+[56/211] Processing URL...
+2025-11-17 16:07:17,436 - INFO - Downloading: https://www.dailydoseofds.com/model-context-protocol-crash-course-part-1/
+2025-11-17 16:07:18,063 - INFO - Saved: model-context-protocol-crash-course-part-1.html
+2025-11-17 16:07:20,065 - INFO - 
+[57/211] Processing URL...
+2025-11-17 16:07:20,066 - INFO - Downloading: https://www.dailydoseofds.com/building-llama-4-from-scratch-with-python/
+2025-11-17 16:07:20,700 - INFO - Saved: building-llama-4-from-scratch-with-python.html
+2025-11-17 16:07:22,702 - INFO - 
+[58/211] Processing URL...
+2025-11-17 16:07:22,703 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-3-with-implementation/
+2025-11-17 16:07:23,331 - INFO - Saved: ai-agents-crash-course-part-3-with-implementation.html
+2025-11-17 16:07:25,335 - INFO - 
+[59/211] Processing URL...
+2025-11-17 16:07:25,336 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-13-with-implementation/
+2025-11-17 16:07:25,949 - INFO - Saved: ai-agents-crash-course-part-13-with-implementation.html
+2025-11-17 16:07:27,951 - INFO - 
+[60/211] Processing URL...
+2025-11-17 16:07:27,952 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-12-with-implementation/
+2025-11-17 16:07:28,582 - INFO - Saved: ai-agents-crash-course-part-12-with-implementation.html
+2025-11-17 16:07:30,587 - INFO - 
+[61/211] Processing URL...
+2025-11-17 16:07:30,588 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-11-with-implementation/
+2025-11-17 16:07:31,224 - INFO - Saved: ai-agents-crash-course-part-11-with-implementation.html
+2025-11-17 16:07:33,226 - INFO - 
+[62/211] Processing URL...
+2025-11-17 16:07:33,227 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-10-with-implementation/
+2025-11-17 16:07:33,892 - INFO - Saved: ai-agents-crash-course-part-10-with-implementation.html
+2025-11-17 16:07:35,894 - INFO - 
+[63/211] Processing URL...
+2025-11-17 16:07:35,895 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-9-with-implementation/
+2025-11-17 16:07:36,538 - INFO - Saved: ai-agents-crash-course-part-9-with-implementation.html
+2025-11-17 16:07:38,540 - INFO - 
+[64/211] Processing URL...
+2025-11-17 16:07:38,541 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-7-with-implementation/
+2025-11-17 16:07:39,170 - INFO - Saved: ai-agents-crash-course-part-7-with-implementation.html
+2025-11-17 16:07:41,172 - INFO - 
+[65/211] Processing URL...
+2025-11-17 16:07:41,173 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-6-with-implementation/
+2025-11-17 16:07:41,807 - INFO - Saved: ai-agents-crash-course-part-6-with-implementation.html
+2025-11-17 16:07:43,809 - INFO - 
+[66/211] Processing URL...
+2025-11-17 16:07:43,810 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-5-with-implementation/
+2025-11-17 16:07:44,448 - INFO - Saved: ai-agents-crash-course-part-5-with-implementation.html
+2025-11-17 16:07:46,451 - INFO - 
+[67/211] Processing URL...
+2025-11-17 16:07:46,452 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-4-with-implementation/
+2025-11-17 16:07:47,187 - INFO - Saved: ai-agents-crash-course-part-4-with-implementation.html
+2025-11-17 16:07:49,189 - INFO - 
+[68/211] Processing URL...
+2025-11-17 16:07:49,190 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-2-with-implementation/
+2025-11-17 16:07:49,862 - INFO - Saved: ai-agents-crash-course-part-2-with-implementation.html
+2025-11-17 16:07:51,865 - INFO - 
+[69/211] Processing URL...
+2025-11-17 16:07:51,866 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-1-with-implementation/
+2025-11-17 16:07:52,584 - INFO - Saved: ai-agents-crash-course-part-1-with-implementation.html
+2025-11-17 16:07:54,586 - INFO - 
+[70/211] Processing URL...
+2025-11-17 16:07:54,587 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-8-with-implementation/
+2025-11-17 16:07:55,186 - INFO - Saved: ai-agents-crash-course-part-8-with-implementation.html
+2025-11-17 16:07:57,189 - INFO - 
+[71/211] Processing URL...
+2025-11-17 16:07:57,189 - INFO - Downloading: https://www.dailydoseofds.com/ai-agents-crash-course-part-14-with-implementation/
+2025-11-17 16:07:57,955 - INFO - Saved: ai-agents-crash-course-part-14-with-implementation.html
+2025-11-17 16:07:59,957 - INFO - 
+[72/211] Processing URL...
+2025-11-17 16:07:59,958 - INFO - Downloading: https://www.dailydoseofds.com/p/deploy-a-qwen-3-agentic-rag/
+2025-11-17 16:08:00,614 - INFO - Saved: p_deploy-a-qwen-3-agentic-rag.html
+2025-11-17 16:08:02,616 - INFO - 
+[73/211] Processing URL...
+2025-11-17 16:08:02,618 - INFO - Downloading: https://www.dailydoseofds.com/a-beginner-friendly-and-comprehensive-deep-dive-on-vector-databases/
+2025-11-17 16:08:03,372 - INFO - Saved: a-beginner-friendly-and-comprehensive-deep-dive-on-vector-databases.html
+2025-11-17 16:08:05,375 - INFO - 
+[74/211] Processing URL...
+2025-11-17 16:08:05,376 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-build-a-multi-agent-brand-monitoring-system/
+2025-11-17 16:08:05,957 - INFO - Saved: p_hands-on-build-a-multi-agent-brand-monitoring-system.html
+2025-11-17 16:08:07,960 - INFO - 
+[75/211] Processing URL...
+2025-11-17 16:08:07,961 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-build-an-ai-agent-with-human-like-memory/
+2025-11-17 16:08:08,601 - INFO - Saved: p_hands-on-build-an-ai-agent-with-human-like-memory.html
+2025-11-17 16:08:10,603 - INFO - 
+[76/211] Processing URL...
+2025-11-17 16:08:10,604 - INFO - Downloading: https://www.dailydoseofds.com/p/multimodal-rag-using-deepseeks-janus/
+2025-11-17 16:08:11,231 - INFO - Saved: p_multimodal-rag-using-deepseeks-janus.html
+2025-11-17 16:08:13,233 - INFO - 
+[77/211] Processing URL...
+2025-11-17 16:08:13,235 - INFO - Downloading: https://www.dailydoseofds.com/p/corrective-rag-agentic-workflow/
+2025-11-17 16:08:13,883 - INFO - Saved: p_corrective-rag-agentic-workflow.html
+2025-11-17 16:08:15,886 - INFO - 
+[78/211] Processing URL...
+2025-11-17 16:08:15,887 - INFO - Downloading: https://www.dailydoseofds.com/p/5-powerful-mcp-servers/
+2025-11-17 16:08:16,479 - INFO - Saved: p_5-powerful-mcp-servers.html
+2025-11-17 16:08:18,482 - INFO - 
+[79/211] Processing URL...
+2025-11-17 16:08:18,484 - INFO - Downloading: https://www.dailydoseofds.com/p/10-most-common-regression-and-classification-loss-functions/
+2025-11-17 16:08:19,104 - INFO - Saved: p_10-most-common-regression-and-classification-loss-functions.html
+2025-11-17 16:08:21,105 - INFO - 
+[80/211] Processing URL...
+2025-11-17 16:08:21,106 - INFO - Downloading: https://www.dailydoseofds.com/p/a-visual-guide-to-agent2agent-a2a-protocol/
+2025-11-17 16:08:21,689 - INFO - Saved: p_a-visual-guide-to-agent2agent-a2a-protocol.html
+2025-11-17 16:08:23,691 - INFO - 
+[81/211] Processing URL...
+2025-11-17 16:08:23,692 - INFO - Downloading: https://www.dailydoseofds.com/p/11-most-important-ds-plots/
+2025-11-17 16:08:24,280 - INFO - Saved: p_11-most-important-ds-plots.html
+2025-11-17 16:08:26,282 - INFO - 
+[82/211] Processing URL...
+2025-11-17 16:08:26,284 - INFO - Downloading: https://www.dailydoseofds.com/p/11-types-of-variables-in-a-dataset/
+2025-11-17 16:08:26,893 - INFO - Saved: p_11-types-of-variables-in-a-dataset.html
+2025-11-17 16:08:28,895 - INFO - 
+[83/211] Processing URL...
+2025-11-17 16:08:28,896 - INFO - Downloading: https://www.dailydoseofds.com/p/numpy-cheat-sheet-for-data-scientists/
+2025-11-17 16:08:29,460 - INFO - Saved: p_numpy-cheat-sheet-for-data-scientists.html
+2025-11-17 16:08:31,462 - INFO - 
+[84/211] Processing URL...
+2025-11-17 16:08:31,464 - INFO - Downloading: https://www.dailydoseofds.com/p/15-pandas-polars-sql-pyspark-translations/
+2025-11-17 16:08:32,094 - INFO - Saved: p_15-pandas-polars-sql-pyspark-translations.html
+2025-11-17 16:08:34,096 - INFO - 
+[85/211] Processing URL...
+2025-11-17 16:08:34,097 - INFO - Downloading: https://www.dailydoseofds.com/p/time-complexity-of-10-ml-algorithms/
+2025-11-17 16:08:34,693 - INFO - Saved: p_time-complexity-of-10-ml-algorithms.html
+2025-11-17 16:08:36,695 - INFO - 
+[86/211] Processing URL...
+2025-11-17 16:08:36,696 - INFO - Downloading: https://www.dailydoseofds.com/p/transfer-learning-fine-tuning-multitask-learning-and-federated-learning/
+2025-11-17 16:08:37,257 - INFO - Saved: p_transfer-learning-fine-tuning-multitask-learning-and-federated-learning.html
+2025-11-17 16:08:39,259 - INFO - 
+[87/211] Processing URL...
+2025-11-17 16:08:39,260 - INFO - Downloading: https://www.dailydoseofds.com/p/4-strategies-for-multi-gpu-training/
+2025-11-17 16:08:39,850 - INFO - Saved: p_4-strategies-for-multi-gpu-training.html
+2025-11-17 16:08:41,853 - INFO - 
+[88/211] Processing URL...
+2025-11-17 16:08:41,854 - INFO - Downloading: https://www.dailydoseofds.com/p/function-calling-mcp-for-llms/
+2025-11-17 16:08:42,517 - INFO - Saved: p_function-calling-mcp-for-llms.html
+2025-11-17 16:08:44,519 - INFO - 
+[89/211] Processing URL...
+2025-11-17 16:08:44,520 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-9-with-implementation/
+2025-11-17 16:08:45,144 - INFO - Saved: a-crash-course-on-building-rag-systems-part-9-with-implementation.html
+2025-11-17 16:08:47,146 - INFO - 
+[90/211] Processing URL...
+2025-11-17 16:08:47,147 - INFO - Downloading: https://www.dailydoseofds.com/p/rag-over-audio-files/
+2025-11-17 16:08:47,854 - INFO - Saved: p_rag-over-audio-files.html
+2025-11-17 16:08:49,858 - INFO - 
+[91/211] Processing URL...
+2025-11-17 16:08:49,859 - INFO - Downloading: https://www.dailydoseofds.com/p/mcp-powered-agentic-rag/
+2025-11-17 16:08:50,441 - INFO - Saved: p_mcp-powered-agentic-rag.html
+2025-11-17 16:08:52,443 - INFO - 
+[92/211] Processing URL...
+2025-11-17 16:08:52,444 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-building-an-mcp-server/
+2025-11-17 16:08:53,080 - INFO - Saved: p_hands-on-building-an-mcp-server.html
+2025-11-17 16:08:55,081 - INFO - 
+[93/211] Processing URL...
+2025-11-17 16:08:55,082 - INFO - Downloading: https://www.dailydoseofds.com/p/sparse-random-projections/
+2025-11-17 16:08:55,694 - INFO - Saved: p_sparse-random-projections.html
+2025-11-17 16:08:57,695 - INFO - 
+[94/211] Processing URL...
+2025-11-17 16:08:57,696 - INFO - Downloading: https://www.dailydoseofds.com/p/5-levels-of-agentic-ai-systems/
+2025-11-17 16:08:58,401 - INFO - Saved: p_5-levels-of-agentic-ai-systems.html
+2025-11-17 16:09:00,404 - INFO - 
+[95/211] Processing URL...
+2025-11-17 16:09:00,405 - INFO - Downloading: https://www.dailydoseofds.com/p/5-agentic-ai-design-patterns/
+2025-11-17 16:09:00,994 - INFO - Saved: p_5-agentic-ai-design-patterns.html
+2025-11-17 16:09:02,996 - INFO - 
+[96/211] Processing URL...
+2025-11-17 16:09:02,997 - INFO - Downloading: https://www.dailydoseofds.com/p/rag-vs-graph-rag/
+2025-11-17 16:09:03,613 - INFO - Saved: p_rag-vs-graph-rag.html
+2025-11-17 16:09:05,616 - INFO - 
+[97/211] Processing URL...
+2025-11-17 16:09:05,618 - INFO - Downloading: https://www.dailydoseofds.com/p/rag-vs-agentic-rag/
+2025-11-17 16:09:06,197 - INFO - Saved: p_rag-vs-agentic-rag.html
+2025-11-17 16:09:08,199 - INFO - 
+[98/211] Processing URL...
+2025-11-17 16:09:08,199 - INFO - Downloading: https://www.dailydoseofds.com/p/5-llm-fine-tuning-techniques/
+2025-11-17 16:09:08,858 - INFO - Saved: p_5-llm-fine-tuning-techniques.html
+2025-11-17 16:09:10,860 - INFO - 
+[99/211] Processing URL...
+2025-11-17 16:09:10,861 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-3-with-implementation/
+2025-11-17 16:09:11,480 - INFO - Saved: a-crash-course-on-building-rag-systems-part-3-with-implementation.html
+2025-11-17 16:09:13,482 - INFO - 
+[100/211] Processing URL...
+2025-11-17 16:09:13,483 - INFO - Downloading: https://www.dailydoseofds.com/p/fireducks-with-seaborn/
+2025-11-17 16:09:14,115 - INFO - Saved: p_fireducks-with-seaborn.html
+2025-11-17 16:09:16,118 - INFO - 
+[101/211] Processing URL...
+2025-11-17 16:09:16,119 - INFO - Downloading: https://www.dailydoseofds.com/p/descriptors-in-python/
+2025-11-17 16:09:16,688 - INFO - Saved: p_descriptors-in-python.html
+2025-11-17 16:09:18,691 - INFO - 
+[102/211] Processing URL...
+2025-11-17 16:09:18,691 - INFO - Downloading: https://www.dailydoseofds.com/p/accelerate-pandas-20x-using-fireducks/
+2025-11-17 16:09:19,337 - INFO - Saved: p_accelerate-pandas-20x-using-fireducks.html
+2025-11-17 16:09:21,339 - INFO - 
+[103/211] Processing URL...
+2025-11-17 16:09:21,340 - INFO - Downloading: https://www.dailydoseofds.com/p/visual-guide-to-model-context-protocol-mcp/
+2025-11-17 16:09:21,948 - INFO - Saved: p_visual-guide-to-model-context-protocol-mcp.html
+2025-11-17 16:09:23,950 - INFO - 
+[104/211] Processing URL...
+2025-11-17 16:09:23,952 - INFO - Downloading: https://www.dailydoseofds.com/p/build-a-reasoning-model-like-deepseek-r1/
+2025-11-17 16:09:24,540 - INFO - Saved: p_build-a-reasoning-model-like-deepseek-r1.html
+2025-11-17 16:09:26,542 - INFO - 
+[105/211] Processing URL...
+2025-11-17 16:09:26,543 - INFO - Downloading: https://www.dailydoseofds.com/p/transformer-vs-mixture-of-experts-in-llms/
+2025-11-17 16:09:27,147 - INFO - Saved: p_transformer-vs-mixture-of-experts-in-llms.html
+2025-11-17 16:09:29,150 - INFO - 
+[106/211] Processing URL...
+2025-11-17 16:09:29,151 - INFO - Downloading: https://www.dailydoseofds.com/p/4-ways-to-run-llms-locally/
+2025-11-17 16:09:29,724 - INFO - Saved: p_4-ways-to-run-llms-locally.html
+2025-11-17 16:09:31,726 - INFO - 
+[107/211] Processing URL...
+2025-11-17 16:09:31,727 - INFO - Downloading: https://www.dailydoseofds.com/p/kv-caching-in-llms-explained-visually/
+2025-11-17 16:09:32,353 - INFO - Saved: p_kv-caching-in-llms-explained-visually.html
+2025-11-17 16:09:34,355 - INFO - 
+[108/211] Processing URL...
+2025-11-17 16:09:34,356 - INFO - Downloading: https://www.dailydoseofds.com/p/open-source-python-development-landscape/
+2025-11-17 16:09:34,929 - INFO - Saved: p_open-source-python-development-landscape.html
+2025-11-17 16:09:36,932 - INFO - 
+[109/211] Processing URL...
+2025-11-17 16:09:36,932 - INFO - Downloading: https://www.dailydoseofds.com/16-techniques-to-supercharge-and-build-real-world-rag-systems-part-2/
+2025-11-17 16:09:37,602 - INFO - Saved: 16-techniques-to-supercharge-and-build-real-world-rag-systems-part-2.html
+2025-11-17 16:09:39,605 - INFO - 
+[110/211] Processing URL...
+2025-11-17 16:09:39,606 - INFO - Downloading: https://www.dailydoseofds.com/16-techniques-to-supercharge-and-build-real-world-rag-systems-part-1/
+2025-11-17 16:09:40,224 - INFO - Saved: 16-techniques-to-supercharge-and-build-real-world-rag-systems-part-1.html
+2025-11-17 16:09:42,228 - INFO - 
+[111/211] Processing URL...
+2025-11-17 16:09:42,229 - INFO - Downloading: https://www.dailydoseofds.com/p/pandas-mind-map/
+2025-11-17 16:09:42,853 - INFO - Saved: p_pandas-mind-map.html
+2025-11-17 16:09:44,855 - INFO - 
+[112/211] Processing URL...
+2025-11-17 16:09:44,856 - INFO - Downloading: https://www.dailydoseofds.com/implementing-dora-an-improved-lora-from-scratch/
+2025-11-17 16:09:45,525 - INFO - Saved: implementing-dora-an-improved-lora-from-scratch.html
+2025-11-17 16:09:47,527 - INFO - 
+[113/211] Processing URL...
+2025-11-17 16:09:47,528 - INFO - Downloading: https://www.dailydoseofds.com/implementing-lora-from-scratch-for-fine-tuning-llms/
+2025-11-17 16:09:49,159 - INFO - Saved: implementing-lora-from-scratch-for-fine-tuning-llms.html
+2025-11-17 16:09:51,161 - INFO - 
+[114/211] Processing URL...
+2025-11-17 16:09:51,162 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-5-with-implementation/
+2025-11-17 16:09:51,894 - INFO - Saved: a-crash-course-on-building-rag-systems-part-5-with-implementation.html
+2025-11-17 16:09:53,898 - INFO - 
+[115/211] Processing URL...
+2025-11-17 16:09:53,899 - INFO - Downloading: https://www.dailydoseofds.com/a-practical-guide-to-integrate-evaluation-and-observability-into-llm-apps/
+2025-11-17 16:09:54,579 - INFO - Saved: a-practical-guide-to-integrate-evaluation-and-observability-into-llm-apps.html
+2025-11-17 16:09:56,582 - INFO - 
+[116/211] Processing URL...
+2025-11-17 16:09:56,582 - INFO - Downloading: https://www.dailydoseofds.com/why-do-we-use-sigmoid-in-logistic-regression/
+2025-11-17 16:09:57,194 - INFO - Saved: why-do-we-use-sigmoid-in-logistic-regression.html
+2025-11-17 16:09:59,197 - INFO - 
+[117/211] Processing URL...
+2025-11-17 16:09:59,198 - INFO - Downloading: https://www.dailydoseofds.com/implementing-massively-parallelized-cuda-programs-from-scratch-using-cuda-programming/
+2025-11-17 16:09:59,851 - INFO - Saved: implementing-massively-parallelized-cuda-programs-from-scratch-using-cuda-programming.html
+2025-11-17 16:10:01,854 - INFO - 
+[118/211] Processing URL...
+2025-11-17 16:10:01,855 - INFO - Downloading: https://www.dailydoseofds.com/a-beginner-friendly-guide-to-multi-gpu-model-training/
+2025-11-17 16:10:02,511 - INFO - Saved: a-beginner-friendly-guide-to-multi-gpu-model-training.html
+2025-11-17 16:10:04,513 - INFO - 
+[119/211] Processing URL...
+2025-11-17 16:10:04,514 - INFO - Downloading: https://www.dailydoseofds.com/p/fireducks-vs-pandas-vs-duckdb-vs-polars/
+2025-11-17 16:10:05,119 - INFO - Saved: p_fireducks-vs-pandas-vs-duckdb-vs-polars.html
+2025-11-17 16:10:07,121 - INFO - 
+[120/211] Processing URL...
+2025-11-17 16:10:07,122 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-100-local-mini-chatgpt/
+2025-11-17 16:10:07,794 - INFO - Saved: p_building-a-100-local-mini-chatgpt.html
+2025-11-17 16:10:09,797 - INFO - 
+[121/211] Processing URL...
+2025-11-17 16:10:09,798 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-8-with-implementation/
+2025-11-17 16:10:10,442 - INFO - Saved: a-crash-course-on-building-rag-systems-part-8-with-implementation.html
+2025-11-17 16:10:12,444 - INFO - 
+[122/211] Processing URL...
+2025-11-17 16:10:12,445 - INFO - Downloading: https://www.dailydoseofds.com/p/lora-qlora-explained-from-a-business-lens/
+2025-11-17 16:10:13,024 - INFO - Saved: p_lora-qlora-explained-from-a-business-lens.html
+2025-11-17 16:10:15,026 - INFO - 
+[123/211] Processing URL...
+2025-11-17 16:10:15,027 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-7-with-implementation/
+2025-11-17 16:10:15,675 - INFO - Saved: a-crash-course-on-building-rag-systems-part-7-with-implementation.html
+2025-11-17 16:10:17,676 - INFO - 
+[124/211] Processing URL...
+2025-11-17 16:10:17,677 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-building-a-multi-agent-news-generator/
+2025-11-17 16:10:18,282 - INFO - Saved: p_hands-on-building-a-multi-agent-news-generator.html
+2025-11-17 16:10:20,285 - INFO - 
+[125/211] Processing URL...
+2025-11-17 16:10:20,286 - INFO - Downloading: https://www.dailydoseofds.com/p/what-is-temperature-in-llms/
+2025-11-17 16:10:20,862 - INFO - Saved: p_what-is-temperature-in-llms.html
+2025-11-17 16:10:22,864 - INFO - 
+[126/211] Processing URL...
+2025-11-17 16:10:22,865 - INFO - Downloading: https://www.dailydoseofds.com/p/generate-synthetic-datasets-with-llama3/
+2025-11-17 16:10:23,555 - INFO - Saved: p_generate-synthetic-datasets-with-llama3.html
+2025-11-17 16:10:25,557 - INFO - 
+[127/211] Processing URL...
+2025-11-17 16:10:25,558 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-6-with-implementation/
+2025-11-17 16:10:26,163 - INFO - Saved: a-crash-course-on-building-rag-systems-part-6-with-implementation.html
+2025-11-17 16:10:28,165 - INFO - 
+[128/211] Processing URL...
+2025-11-17 16:10:28,166 - INFO - Downloading: https://www.dailydoseofds.com/p/implementing-a-siamese-network/
+2025-11-17 16:10:28,793 - INFO - Saved: p_implementing-a-siamese-network.html
+2025-11-17 16:10:30,795 - INFO - 
+[129/211] Processing URL...
+2025-11-17 16:10:30,796 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-4-with-implementation/
+2025-11-17 16:10:31,455 - INFO - Saved: a-crash-course-on-building-rag-systems-part-4-with-implementation.html
+2025-11-17 16:10:33,457 - INFO - 
+[130/211] Processing URL...
+2025-11-17 16:10:33,458 - INFO - Downloading: https://www.dailydoseofds.com/p/pandas-vs-fireducks-performance-comparison/
+2025-11-17 16:10:34,147 - INFO - Saved: p_pandas-vs-fireducks-performance-comparison.html
+2025-11-17 16:10:36,150 - INFO - 
+[131/211] Processing URL...
+2025-11-17 16:10:36,151 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-building-a-llama-ocr-app/
+2025-11-17 16:10:36,753 - INFO - Saved: p_hands-on-building-a-llama-ocr-app.html
+2025-11-17 16:10:38,755 - INFO - 
+[132/211] Processing URL...
+2025-11-17 16:10:38,756 - INFO - Downloading: https://www.dailydoseofds.com/p/mixed-precision-training/
+2025-11-17 16:10:39,375 - INFO - Saved: p_mixed-precision-training.html
+2025-11-17 16:10:41,377 - INFO - 
+[133/211] Processing URL...
+2025-11-17 16:10:41,378 - INFO - Downloading: https://www.dailydoseofds.com/p/intro-to-react-reasoning-and-action-agents/
+2025-11-17 16:10:41,991 - INFO - Saved: p_intro-to-react-reasoning-and-action-agents.html
+2025-11-17 16:10:43,994 - INFO - 
+[134/211] Processing URL...
+2025-11-17 16:10:43,995 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-rag-app-using-llama-3-3/
+2025-11-17 16:10:44,612 - INFO - Saved: p_building-a-rag-app-using-llama-3-3.html
+2025-11-17 16:10:46,614 - INFO - 
+[135/211] Processing URL...
+2025-11-17 16:10:46,616 - INFO - Downloading: https://www.dailydoseofds.com/p/a-hands-on-demo-on-autoencoders/
+2025-11-17 16:10:47,247 - INFO - Saved: p_a-hands-on-demo-on-autoencoders.html
+2025-11-17 16:10:49,250 - INFO - 
+[136/211] Processing URL...
+2025-11-17 16:10:49,251 - INFO - Downloading: https://www.dailydoseofds.com/p/identify-drift-using-proxy-labeling/
+2025-11-17 16:10:49,855 - INFO - Saved: p_identify-drift-using-proxy-labeling.html
+2025-11-17 16:10:51,857 - INFO - 
+[137/211] Processing URL...
+2025-11-17 16:10:51,858 - INFO - Downloading: https://www.dailydoseofds.com/p/hands-on-building-a-real-time-ai-voice-bot/
+2025-11-17 16:10:52,524 - INFO - Saved: p_hands-on-building-a-real-time-ai-voice-bot.html
+2025-11-17 16:10:54,527 - INFO - 
+[138/211] Processing URL...
+2025-11-17 16:10:54,528 - INFO - Downloading: https://www.dailydoseofds.com/p/building-a-multi-agent-financial-analyst/
+2025-11-17 16:10:55,139 - INFO - Saved: p_building-a-multi-agent-financial-analyst.html
+2025-11-17 16:10:57,141 - INFO - 
+[139/211] Processing URL...
+2025-11-17 16:10:57,142 - INFO - Downloading: https://www.dailydoseofds.com/p/all-reduce-and-ring-reduce-for-model-synchronization-in-multi-gpu-training/
+2025-11-17 16:10:57,777 - INFO - Saved: p_all-reduce-and-ring-reduce-for-model-synchronization-in-multi-gpu-training.html
+2025-11-17 16:10:59,779 - INFO - 
+[140/211] Processing URL...
+2025-11-17 16:10:59,780 - INFO - Downloading: https://www.dailydoseofds.com/p/8-alternatives-to-traditional-plots/
+2025-11-17 16:11:00,381 - INFO - Saved: p_8-alternatives-to-traditional-plots.html
+2025-11-17 16:11:02,384 - INFO - 
+[141/211] Processing URL...
+2025-11-17 16:11:02,385 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-building-rag-systems-part-2-with-implementations/
+2025-11-17 16:11:03,052 - INFO - Saved: a-crash-course-on-building-rag-systems-part-2-with-implementations.html
+2025-11-17 16:11:05,055 - INFO - 
+[142/211] Processing URL...
+2025-11-17 16:11:05,055 - INFO - Downloading: https://www.dailydoseofds.com/p/traditional-rag-vs-hyde/
+2025-11-17 16:11:05,641 - INFO - Saved: p_traditional-rag-vs-hyde.html
+2025-11-17 16:11:07,643 - INFO - 
+[143/211] Processing URL...
+2025-11-17 16:11:07,645 - INFO - Downloading: https://www.dailydoseofds.com/p/contrastive-learning-using-siamese-networks/
+2025-11-17 16:11:08,333 - INFO - Saved: p_contrastive-learning-using-siamese-networks.html
+2025-11-17 16:11:10,336 - INFO - 
+[144/211] Processing URL...
+2025-11-17 16:11:10,337 - INFO - Downloading: https://www.dailydoseofds.com/p/shuffle-feature-importance/
+2025-11-17 16:11:10,942 - INFO - Saved: p_shuffle-feature-importance.html
+2025-11-17 16:11:12,944 - INFO - 
+[145/211] Processing URL...
+2025-11-17 16:11:12,946 - INFO - Downloading: https://www.dailydoseofds.com/p/5-chunking-strategies-for-rag/
+2025-11-17 16:11:13,658 - INFO - Saved: p_5-chunking-strategies-for-rag.html
+2025-11-17 16:11:15,661 - INFO - 
+[146/211] Processing URL...
+2025-11-17 16:11:15,662 - INFO - Downloading: https://www.dailydoseofds.com/p/knowledge-distillation-with-teacher-assistant-for-model-compression/
+2025-11-17 16:11:16,284 - INFO - Saved: p_knowledge-distillation-with-teacher-assistant-for-model-compression.html
+2025-11-17 16:11:18,286 - INFO - 
+[147/211] Processing URL...
+2025-11-17 16:11:18,287 - INFO - Downloading: https://www.dailydoseofds.com/p/use-box-plots-with-caution/
+2025-11-17 16:11:18,882 - INFO - Saved: p_use-box-plots-with-caution.html
+2025-11-17 16:11:20,885 - INFO - 
+[148/211] Processing URL...
+2025-11-17 16:11:20,887 - INFO - Downloading: https://www.dailydoseofds.com/p/how-to-assess-correlation-on-ordinal-data/
+2025-11-17 16:11:21,494 - INFO - Saved: p_how-to-assess-correlation-on-ordinal-data.html
+2025-11-17 16:11:23,496 - INFO - 
+[149/211] Processing URL...
+2025-11-17 16:11:23,497 - INFO - Downloading: https://www.dailydoseofds.com/p/categorization-of-clustering-algorithms/
+2025-11-17 16:11:24,133 - INFO - Saved: p_categorization-of-clustering-algorithms.html
+2025-11-17 16:11:26,135 - INFO - 
+[150/211] Processing URL...
+2025-11-17 16:11:26,136 - INFO - Downloading: https://www.dailydoseofds.com/p/accuracy-can-be-deceptive/
+2025-11-17 16:11:26,749 - INFO - Saved: p_accuracy-can-be-deceptive.html
+2025-11-17 16:11:28,753 - INFO - 
+[151/211] Processing URL...
+2025-11-17 16:11:28,755 - INFO - Downloading: https://www.dailydoseofds.com/p/build-a-multi-agent-research-assistant-with-swarmzero/
+2025-11-17 16:11:29,384 - INFO - Saved: p_build-a-multi-agent-research-assistant-with-swarmzero.html
+2025-11-17 16:11:31,388 - INFO - 
+[152/211] Processing URL...
+2025-11-17 16:11:31,389 - INFO - Downloading: https://www.dailydoseofds.com/p/run-llms-locally-with-ollama/
+2025-11-17 16:11:32,089 - INFO - Saved: p_run-llms-locally-with-ollama.html
+2025-11-17 16:11:34,092 - INFO - 
+[153/211] Processing URL...
+2025-11-17 16:11:34,093 - INFO - Downloading: https://www.dailydoseofds.com/p/a-crash-course-on-rag-systems-part-2/
+2025-11-17 16:11:34,670 - INFO - Saved: p_a-crash-course-on-rag-systems-part-2.html
+2025-11-17 16:11:36,672 - INFO - 
+[154/211] Processing URL...
+2025-11-17 16:11:36,673 - INFO - Downloading: https://www.dailydoseofds.com/p/prompting-vs-rag-vs-fine-tuning/
+2025-11-17 16:11:37,311 - INFO - Saved: p_prompting-vs-rag-vs-fine-tuning.html
+2025-11-17 16:11:39,313 - INFO - 
+[155/211] Processing URL...
+2025-11-17 16:11:39,314 - INFO - Downloading: https://www.dailydoseofds.com/p/avoid-using-pca-for-visualization-unless/
+2025-11-17 16:11:39,886 - INFO - Saved: p_avoid-using-pca-for-visualization-unless.html
+2025-11-17 16:11:41,889 - INFO - 
+[156/211] Processing URL...
+2025-11-17 16:11:41,890 - INFO - Downloading: https://www.dailydoseofds.com/p/from-pytorch-to-lightning-fabric/
+2025-11-17 16:11:42,673 - INFO - Saved: p_from-pytorch-to-lightning-fabric.html
+2025-11-17 16:11:44,677 - INFO - 
+[157/211] Processing URL...
+2025-11-17 16:11:44,678 - INFO - Downloading: https://www.dailydoseofds.com/p/techniques-to-extend-context-length-of-llms/
+2025-11-17 16:11:45,354 - INFO - Saved: p_techniques-to-extend-context-length-of-llms.html
+2025-11-17 16:11:47,356 - INFO - 
+[158/211] Processing URL...
+2025-11-17 16:11:47,357 - INFO - Downloading: https://www.dailydoseofds.com/p/kernelpca-vs-pca/
+2025-11-17 16:11:48,134 - INFO - Saved: p_kernelpca-vs-pca.html
+2025-11-17 16:11:50,138 - INFO - 
+[159/211] Processing URL...
+2025-11-17 16:11:50,139 - INFO - Downloading: https://www.dailydoseofds.com/bi-encoders-and-cross-encoders-for-sentence-pair-similarity-scoring-part-1/
+2025-11-17 16:11:50,832 - INFO - Saved: bi-encoders-and-cross-encoders-for-sentence-pair-similarity-scoring-part-1.html
+2025-11-17 16:11:52,834 - INFO - 
+[160/211] Processing URL...
+2025-11-17 16:11:52,835 - INFO - Downloading: https://www.dailydoseofds.com/augsbert-bi-encoders-cross-encoders-for-sentence-pair-similarity-scoring-part-2/
+2025-11-17 16:11:53,872 - INFO - Saved: augsbert-bi-encoders-cross-encoders-for-sentence-pair-similarity-scoring-part-2.html
+2025-11-17 16:11:55,875 - INFO - 
+[161/211] Processing URL...
+2025-11-17 16:11:55,875 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-graph-neural-networks-implementation-included-part-3/
+2025-11-17 16:11:56,819 - INFO - Saved: a-crash-course-on-graph-neural-networks-implementation-included-part-3.html
+2025-11-17 16:11:58,822 - INFO - 
+[162/211] Processing URL...
+2025-11-17 16:11:58,823 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-model-interpretability-part-3/
+2025-11-17 16:11:59,605 - INFO - Saved: a-crash-course-on-model-interpretability-part-3.html
+2025-11-17 16:12:01,608 - INFO - 
+[163/211] Processing URL...
+2025-11-17 16:12:01,609 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-model-interpretability-part-1/
+2025-11-17 16:12:02,402 - INFO - Saved: a-crash-course-on-model-interpretability-part-1.html
+2025-11-17 16:12:04,405 - INFO - 
+[164/211] Processing URL...
+2025-11-17 16:12:04,406 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-model-interpretability-part-2/
+2025-11-17 16:12:05,146 - INFO - Saved: a-crash-course-on-model-interpretability-part-2.html
+2025-11-17 16:12:07,148 - INFO - 
+[165/211] Processing URL...
+2025-11-17 16:12:07,149 - INFO - Downloading: https://www.dailydoseofds.com/15-ways-to-optimize-neural-network-training-with-implementation/
+2025-11-17 16:12:08,057 - INFO - Saved: 15-ways-to-optimize-neural-network-training-with-implementation.html
+2025-11-17 16:12:10,059 - INFO - 
+[166/211] Processing URL...
+2025-11-17 16:12:10,061 - INFO - Downloading: https://www.dailydoseofds.com/a-mathematical-deep-dive-into-the-curse-of-dimensionality/
+2025-11-17 16:12:10,816 - INFO - Saved: a-mathematical-deep-dive-into-the-curse-of-dimensionality.html
+2025-11-17 16:12:12,819 - INFO - 
+[167/211] Processing URL...
+2025-11-17 16:12:12,820 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-graph-neural-networks-implementation-included/
+2025-11-17 16:12:13,547 - INFO - Saved: a-crash-course-on-graph-neural-networks-implementation-included.html
+2025-11-17 16:12:15,552 - INFO - 
+[168/211] Processing URL...
+2025-11-17 16:12:15,553 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-graph-neural-networks-implementation-included-2/
+2025-11-17 16:12:16,282 - INFO - Saved: a-crash-course-on-graph-neural-networks-implementation-included-2.html
+2025-11-17 16:12:18,286 - INFO - 
+[169/211] Processing URL...
+2025-11-17 16:12:18,287 - INFO - Downloading: https://www.dailydoseofds.com/formulating-and-implementing-xgboost-from-scratch/
+2025-11-17 16:12:19,146 - INFO - Saved: formulating-and-implementing-xgboost-from-scratch.html
+2025-11-17 16:12:21,148 - INFO - 
+[170/211] Processing URL...
+2025-11-17 16:12:21,149 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-of-model-calibration-part-2/
+2025-11-17 16:12:21,837 - INFO - Saved: a-crash-course-of-model-calibration-part-2.html
+2025-11-17 16:12:23,841 - INFO - 
+[171/211] Processing URL...
+2025-11-17 16:12:23,842 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-of-model-calibration-classification-models/
+2025-11-17 16:12:24,567 - INFO - Saved: a-crash-course-of-model-calibration-classification-models.html
+2025-11-17 16:12:26,570 - INFO - 
+[172/211] Processing URL...
+2025-11-17 16:12:26,571 - INFO - Downloading: https://www.dailydoseofds.com/quantization-optimize-ml-models-to-run-them-on-tiny-hardware/
+2025-11-17 16:12:27,417 - INFO - Saved: quantization-optimize-ml-models-to-run-them-on-tiny-hardware.html
+2025-11-17 16:12:29,420 - INFO - 
+[173/211] Processing URL...
+2025-11-17 16:12:29,421 - INFO - Downloading: https://www.dailydoseofds.com/conformal-predictions-build-confidence-in-your-ml-models-predictions/
+2025-11-17 16:12:30,198 - INFO - Saved: conformal-predictions-build-confidence-in-your-ml-models-predictions.html
+2025-11-17 16:12:32,201 - INFO - 
+[174/211] Processing URL...
+2025-11-17 16:12:32,202 - INFO - Downloading: https://www.dailydoseofds.com/gaussian-mixture-models-gmm/
+2025-11-17 16:12:32,954 - INFO - Saved: gaussian-mixture-models-gmm.html
+2025-11-17 16:12:34,957 - INFO - 
+[175/211] Processing URL...
+2025-11-17 16:12:34,958 - INFO - Downloading: https://www.dailydoseofds.com/hdbscan-the-supercharged-version-of-dbscan-an-algorithmic-deep-dive/
+2025-11-17 16:12:35,640 - INFO - Saved: hdbscan-the-supercharged-version-of-dbscan-an-algorithmic-deep-dive.html
+2025-11-17 16:12:37,642 - INFO - 
+[176/211] Processing URL...
+2025-11-17 16:12:37,643 - INFO - Downloading: https://www.dailydoseofds.com/dbscan-the-faster-and-scalable-alternative-to-dbscan-clustering/
+2025-11-17 16:12:38,343 - INFO - Saved: dbscan-the-faster-and-scalable-alternative-to-dbscan-clustering.html
+2025-11-17 16:12:40,345 - INFO - 
+[177/211] Processing URL...
+2025-11-17 16:12:40,346 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-causality-part-2/
+2025-11-17 16:12:41,099 - INFO - Saved: a-crash-course-on-causality-part-2.html
+2025-11-17 16:12:43,102 - INFO - 
+[178/211] Processing URL...
+2025-11-17 16:12:43,103 - INFO - Downloading: https://www.dailydoseofds.com/a-crash-course-on-causality-part-1/
+2025-11-17 16:12:43,878 - INFO - Saved: a-crash-course-on-causality-part-1.html
+2025-11-17 16:12:45,881 - INFO - 
+[179/211] Processing URL...
+2025-11-17 16:12:45,883 - INFO - Downloading: https://www.dailydoseofds.com/develop-an-elegant-testing-framework-for-python-using-pytest/
+2025-11-17 16:12:46,597 - INFO - Saved: develop-an-elegant-testing-framework-for-python-using-pytest.html
+2025-11-17 16:12:48,599 - INFO - 
+[180/211] Processing URL...
+2025-11-17 16:12:48,601 - INFO - Downloading: https://www.dailydoseofds.com/how-to-scale-model-training/
+2025-11-17 16:12:49,273 - INFO - Saved: how-to-scale-model-training.html
+2025-11-17 16:12:51,277 - INFO - 
+[181/211] Processing URL...
+2025-11-17 16:12:51,277 - INFO - Downloading: https://www.dailydoseofds.com/implementing-kans-from-scratch-using-pytorch/
+2025-11-17 16:12:52,060 - INFO - Saved: implementing-kans-from-scratch-using-pytorch.html
+2025-11-17 16:12:54,063 - INFO - 
+[182/211] Processing URL...
+2025-11-17 16:12:54,064 - INFO - Downloading: https://www.dailydoseofds.com/understanding-lora-derived-techniques-for-optimal-llm-fine-tuning/
+2025-11-17 16:12:54,890 - INFO - Saved: understanding-lora-derived-techniques-for-optimal-llm-fine-tuning.html
+2025-11-17 16:12:56,893 - INFO - 
+[183/211] Processing URL...
+2025-11-17 16:12:56,894 - INFO - Downloading: https://www.dailydoseofds.com/a-beginner-friendly-introduction-to-kolmogorov-arnold-networks-kan/
+2025-11-17 16:12:57,644 - INFO - Saved: a-beginner-friendly-introduction-to-kolmogorov-arnold-networks-kan.html
+2025-11-17 16:12:59,647 - INFO - 
+[184/211] Processing URL...
+2025-11-17 16:12:59,649 - INFO - Downloading: https://www.dailydoseofds.com/object-oriented-programming-with-python-for-data-scientists/
+2025-11-17 16:13:00,492 - INFO - Saved: object-oriented-programming-with-python-for-data-scientists.html
+2025-11-17 16:13:02,495 - INFO - 
+[185/211] Processing URL...
+2025-11-17 16:13:02,496 - INFO - Downloading: https://www.dailydoseofds.com/8-fatal-yet-non-obvious-pitfalls-and-cautionary-measures-in-data-science/
+2025-11-17 16:13:03,185 - INFO - Saved: 8-fatal-yet-non-obvious-pitfalls-and-cautionary-measures-in-data-science.html
+2025-11-17 16:13:05,188 - INFO - 
+[186/211] Processing URL...
+2025-11-17 16:13:05,189 - INFO - Downloading: https://www.dailydoseofds.com/why-is-relu-a-non-linear-activation-function/
+2025-11-17 16:13:05,950 - INFO - Saved: why-is-relu-a-non-linear-activation-function.html
+2025-11-17 16:13:07,953 - INFO - 
+[187/211] Processing URL...
+2025-11-17 16:13:07,954 - INFO - Downloading: https://www.dailydoseofds.com/you-cannot-build-large-data-projects-until-you-learn-data-version-control/
+2025-11-17 16:13:08,628 - INFO - Saved: you-cannot-build-large-data-projects-until-you-learn-data-version-control.html
+2025-11-17 16:13:10,630 - INFO - 
+[188/211] Processing URL...
+2025-11-17 16:13:10,632 - INFO - Downloading: https://www.dailydoseofds.com/5-must-know-ways-to-test-ml-models-in-production-implementation-included/
+2025-11-17 16:13:11,401 - INFO - Saved: 5-must-know-ways-to-test-ml-models-in-production-implementation-included.html
+2025-11-17 16:13:13,405 - INFO - 
+[189/211] Processing URL...
+2025-11-17 16:13:13,406 - INFO - Downloading: https://www.dailydoseofds.com/deploy-version-control-and-manage-ml-models-right-from-your-jupyter-notebook-with-modelbit/
+2025-11-17 16:13:14,153 - INFO - Saved: deploy-version-control-and-manage-ml-models-right-from-your-jupyter-notebook-with-modelbit.html
+2025-11-17 16:13:16,157 - INFO - 
+[190/211] Processing URL...
+2025-11-17 16:13:16,158 - INFO - Downloading: https://www.dailydoseofds.com/why-bagging-is-so-ridiculously-effective-at-variance-reduction/
+2025-11-17 16:13:16,867 - INFO - Saved: why-bagging-is-so-ridiculously-effective-at-variance-reduction.html
+2025-11-17 16:13:18,870 - INFO - 
+[191/211] Processing URL...
+2025-11-17 16:13:18,870 - INFO - Downloading: https://www.dailydoseofds.com/model-compression-a-critical-step-towards-efficient-machine-learning/
+2025-11-17 16:13:19,651 - INFO - Saved: model-compression-a-critical-step-towards-efficient-machine-learning.html
+2025-11-17 16:13:21,656 - INFO - 
+[192/211] Processing URL...
+2025-11-17 16:13:21,657 - INFO - Downloading: https://www.dailydoseofds.com/11-powerful-techniques-to-supercharge-your-ml-models/
+2025-11-17 16:13:22,332 - INFO - Saved: 11-powerful-techniques-to-supercharge-your-ml-models.html
+2025-11-17 16:13:24,336 - INFO - 
+[193/211] Processing URL...
+2025-11-17 16:13:24,337 - INFO - Downloading: https://www.dailydoseofds.com/a-detailed-and-beginner-friendly-introduction-to-pytorch-lightning-the-supercharged-pytorch/
+2025-11-17 16:13:25,073 - INFO - Saved: a-detailed-and-beginner-friendly-introduction-to-pytorch-lightning-the-supercharged-pytorch.html
+2025-11-17 16:13:27,076 - INFO - 
+[194/211] Processing URL...
+2025-11-17 16:13:27,078 - INFO - Downloading: https://www.dailydoseofds.com/pytorch-models-are-not-deployment-friendly-supercharge-them-with-torchscript/
+2025-11-17 16:13:27,748 - INFO - Saved: pytorch-models-are-not-deployment-friendly-supercharge-them-with-torchscript.html
+2025-11-17 16:13:29,751 - INFO - 
+[195/211] Processing URL...
+2025-11-17 16:13:29,752 - INFO - Downloading: https://www.dailydoseofds.com/augmenting-llms-fine-tuning-or-rag/
+2025-11-17 16:13:30,489 - INFO - Saved: augmenting-llms-fine-tuning-or-rag.html
+2025-11-17 16:13:32,493 - INFO - 
+[196/211] Processing URL...
+2025-11-17 16:13:32,494 - INFO - Downloading: https://www.dailydoseofds.com/dont-stop-at-pandas-and-sklearn-get-started-with-spark-dataframes-and-big-data-ml-using-pyspark/
+2025-11-17 16:13:33,354 - INFO - Saved: dont-stop-at-pandas-and-sklearn-get-started-with-spark-dataframes-and-big-data-ml-using-pyspark.html
+2025-11-17 16:13:35,357 - INFO - 
+[197/211] Processing URL...
+2025-11-17 16:13:35,358 - INFO - Downloading: https://www.dailydoseofds.com/you-are-probably-building-inconsistent-classification-models-without-even-realizing/
+2025-11-17 16:13:36,076 - INFO - Saved: you-are-probably-building-inconsistent-classification-models-without-even-realizing.html
+2025-11-17 16:13:38,079 - INFO - 
+[198/211] Processing URL...
+2025-11-17 16:13:38,080 - INFO - Downloading: https://www.dailydoseofds.com/why-sklearns-logistic-regression-has-no-learning-rate-hyperparameter/
+2025-11-17 16:13:38,786 - INFO - Saved: why-sklearns-logistic-regression-has-no-learning-rate-hyperparameter.html
+2025-11-17 16:13:40,788 - INFO - 
+[199/211] Processing URL...
+2025-11-17 16:13:40,789 - INFO - Downloading: https://www.dailydoseofds.com/why-do-we-use-log-loss-to-train-logistic-regression/
+2025-11-17 16:13:41,534 - INFO - Saved: why-do-we-use-log-loss-to-train-logistic-regression.html
+2025-11-17 16:13:43,537 - INFO - 
+[200/211] Processing URL...
+2025-11-17 16:13:43,539 - INFO - Downloading: https://www.dailydoseofds.com/how-to-immensely-optimize-your-machine-learning-development-and-operations-with-mlflow/
+2025-11-17 16:13:44,395 - INFO - Saved: how-to-immensely-optimize-your-machine-learning-development-and-operations-with-mlflow.html
+2025-11-17 16:13:46,398 - INFO - 
+[201/211] Processing URL...
+2025-11-17 16:13:46,399 - INFO - Downloading: https://www.dailydoseofds.com/federated-learning-a-critical-step-towards-privacy-preserving-machine-learning/
+2025-11-17 16:13:47,043 - INFO - Saved: federated-learning-a-critical-step-towards-privacy-preserving-machine-learning.html
+2025-11-17 16:13:49,045 - INFO - 
+[202/211] Processing URL...
+2025-11-17 16:13:49,046 - INFO - Downloading: https://www.dailydoseofds.com/how-to-streamline-machine-learning-workflow-with-dvc/
+2025-11-17 16:13:49,656 - INFO - Saved: how-to-streamline-machine-learning-workflow-with-dvc.html
+2025-11-17 16:13:51,658 - INFO - 
+[203/211] Processing URL...
+2025-11-17 16:13:51,659 - INFO - Downloading: https://www.dailydoseofds.com/why-r-squared-is-a-flawed-regression-metric/
+2025-11-17 16:13:52,281 - INFO - Saved: why-r-squared-is-a-flawed-regression-metric.html
+2025-11-17 16:13:54,284 - INFO - 
+[204/211] Processing URL...
+2025-11-17 16:13:54,285 - INFO - Downloading: https://www.dailydoseofds.com/sklearn-models-are-not-deployment-friendly-supercharge-them-with-gpus-first/
+2025-11-17 16:13:54,881 - INFO - Saved: sklearn-models-are-not-deployment-friendly-supercharge-them-with-gpus-first.html
+2025-11-17 16:13:56,883 - INFO - 
+[205/211] Processing URL...
+2025-11-17 16:13:56,885 - INFO - Downloading: https://www.dailydoseofds.com/how-to-structure-your-code-for-machine-learning-development/
+2025-11-17 16:13:57,480 - INFO - Saved: how-to-structure-your-code-for-machine-learning-development.html
+2025-11-17 16:13:59,482 - INFO - 
+[206/211] Processing URL...
+2025-11-17 16:13:59,483 - INFO - Downloading: https://www.dailydoseofds.com/generalized-linear-models-glms-the-supercharged-linear-regression/
+2025-11-17 16:14:00,098 - INFO - Saved: generalized-linear-models-glms-the-supercharged-linear-regression.html
+2025-11-17 16:14:02,100 - INFO - 
+[207/211] Processing URL...
+2025-11-17 16:14:02,101 - INFO - Downloading: https://www.dailydoseofds.com/bayesian-optimization-for-hyperparameter-tuning/
+2025-11-17 16:14:02,752 - INFO - Saved: bayesian-optimization-for-hyperparameter-tuning.html
+2025-11-17 16:14:04,755 - INFO - 
+[208/211] Processing URL...
+2025-11-17 16:14:04,757 - INFO - Downloading: https://www.dailydoseofds.com/formulating-and-implementing-the-t-sne-algorithm-from-scratch/
+2025-11-17 16:14:05,438 - INFO - Saved: formulating-and-implementing-the-t-sne-algorithm-from-scratch.html
+2025-11-17 16:14:07,440 - INFO - 
+[209/211] Processing URL...
+2025-11-17 16:14:07,441 - INFO - Downloading: https://www.dailydoseofds.com/formulating-the-principal-component-analysis-algorithm-from-scratch/
+2025-11-17 16:14:08,101 - INFO - Saved: formulating-the-principal-component-analysis-algorithm-from-scratch.html
+2025-11-17 16:14:10,105 - INFO - 
+[210/211] Processing URL...
+2025-11-17 16:14:10,106 - INFO - Downloading: https://www.dailydoseofds.com/where-did-the-assumptions-of-linear-regression-originate-from/
+2025-11-17 16:14:10,833 - INFO - Saved: where-did-the-assumptions-of-linear-regression-originate-from.html
+2025-11-17 16:14:12,835 - INFO - 
+[211/211] Processing URL...
+2025-11-17 16:14:12,837 - INFO - Downloading: https://www.dailydoseofds.com/the-origin-of-regularization/
+2025-11-17 16:14:13,430 - INFO - Saved: the-origin-of-regularization.html
+2025-11-17 16:14:15,433 - INFO - 
+==================================================
+2025-11-17 16:14:15,445 - INFO - ==================================================

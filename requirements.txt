@@ -1,0 +1,32 @@
+# Requirements
+
+## Core Dependencies
+- Python >= 3.13
+- yfinance - Stock data API
+- pandas - Data manipulation
+- numpy - Numerical computing
+- matplotlib - Static visualizations
+- seaborn - Statistical plotting
+- plotly - Interactive charts
+- ta-lib - Technical analysis
+- scikit-learn - Machine learning
+- beautifulsoup4 - Web scraping
+- requests - HTTP library
+
+## Development Dependencies
+- pytest - Testing framework
+
+## Installation
+
+All dependencies are managed via UV:
+
+```bash
+# Install all dependencies
+uv sync
+
+# Add a new dependency
+uv add <package-name>
+
+# Add a development dependency
+uv add <package-name> --dev
+```

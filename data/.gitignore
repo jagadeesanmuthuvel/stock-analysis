@@ -1,0 +1,16 @@
+# Data files
+*.csv
+*.xlsx
+*.json
+*.pkl
+*.pickle
+
+# Output files
+*.html
+*.png
+*.jpg
+*.pdf
+
+# Temporary files
+*.tmp
+*.log
